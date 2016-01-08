@@ -32,8 +32,8 @@ ridge : 페이지 돌출형 느낌선
  
 background : 관련 설정들 (단일 설정: color image repeat)
 background-color : 바탕색 , 속성값은 #rr,gg,bb , white,gray,black
-background-image : 배경 이미지 값예) url(images/background.gif)
-background-repeat : 반복 여부 (
+background-image : 배경 이미지 값 예) url(images/background.gif)
+background-repeat : 반복 여부 
 repeat : 기본값  
 no-repeat : 반복 없음
 repeat-x : x 축으로 반복
@@ -49,7 +49,7 @@ position : 위치 속성
 static : 기본값 , float 속성을 사용가능 해짐.
 absolute : 절대 좌표값을 잡을 수 있다.
 fixed : 고정-브라우저 상대적 좌표 , 주로 광고를 표시 할때
-relative : ?
+relative : 현재 위치에서의 상대적인 위치로 이동.
 top : 위로 부터 위치
 left : 왼쪽으로 부터 위치
 z-index : 층을 의미 값이 높을 수록 위쪽에 있음.
